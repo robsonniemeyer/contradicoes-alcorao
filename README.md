@@ -23,7 +23,7 @@ O que se observa na leitura atenta do **Alcorão** — em seu texto em **árabe 
 ### A duração da Criação (6 dias ou 8 dias?)
 * **Alcorão 7:54 (e 10:3, 11:7, 25:59):** *فِي سِتَّةِ أَيَّامٍ* (*fī sittati ayyāmin*) — Deus criou os céus e a terra em **seis dias**.
 * **Alcorão 41:9–12:** *فِي يَوْمَيْنِ* (*fī yawmayni*, v. 9) / *فِي أَرْبَعَةِ أَيَّامٍ* (*fī arbaʿati ayyāmin*, v. 10) / *فِي يَوْمَيْنِ* (*fī yawmayni*, v. 12) — Criou a terra em **dois dias**, dispôs as montanhas e o sustento em **quatro dias** e completou os sete céus em **dois dias** (totalizando **oito dias**).
-* **Análise semântica e de tradução:** A soma aritmética literal de $2 + 4 + 2$ resulta em 8 dias. Exegetas clássicos propõem que os "quatro dias" do versículo 10 englobam os dois primeiros (fazendo $2 + 2 = 4$), mas a sintaxe árabe utiliza a preposição *fī* ("em") de forma sequencial com o conectivo *thumma* ("então/depois"), sem indicar sobreposição temporal.
+* **Análise semântica e de tradução:** A soma aritmética literal de 2 + 4 + 2 resulta em 8 dias. Exegetas clássicos propõem que os "quatro dias" do versículo 10 englobam os dois primeiros (fazendo 2 + 2 = 4), mas a sintaxe árabe utiliza a preposição *fī* ("em") de forma sequencial com o conectivo *thumma* ("então/depois"), sem indicar sobreposição temporal.
 
 ### A duração de um dia para Deus (1.000 anos ou 50.000 anos?)
 * **Alcorão 22:47 (e 32:5):** *كَأَلْفِ سَنَةٍ مِّمَّا تَعُدُّونَ* (*ka-alfi sanatin mimmā taʿuddūn*) — Um dia junto ao teu Senhor equivale a **mil anos** dos que contais.
@@ -32,7 +32,7 @@ O que se observa na leitura atenta do **Alcorão** — em seu texto em **árabe 
 
 ### A matemática das leis de herança (soma superior a 100%)
 * **Alcorão 4:11–12:** *فَلَهُنَّ ثُلُثَا مَا تَرَكَ* (*fa-lahunna thuluthā mā taraka* — 2/3 para as filhas), *لِكُلِّ وَاحِدٍ مِّنْهُمَا السُّدُسُ* (*li-kulli wāḥidin minhumā al-sudusu* — 1/6 para o pai e 1/6 para a mãe) e *فَلَهُنَّ الثُّمُنُ* (*fa-lahunna al-thumunu* — 1/8 para a esposa).
-* **Inconsistência aritmética:** Caso um homem morra deixando esposa ($\frac{1}{8}$), pai ($\frac{1}{6}$), mãe ($\frac{1}{6}$) e três filhas ($\frac{2}{3}$), a soma das frações fixas estipuladas pelo texto resulta em $\frac{1}{8} + \frac{1}{6} + \frac{1}{6} + \frac{2}{3} = \frac{27}{24}$ (**112,5%** do espólio).
+* **Inconsistência aritmética:** Caso um homem morra deixando esposa (1/8), pai (1/6), mãe (1/6) e três filhas (2/3), a soma das frações fixas estipuladas pelo texto resulta em **1/8 + 1/6 + 1/6 + 2/3 = 27/24** (**112,5%** do espólio).
 * **Análise semântica e de tradução:** As frações no texto são expressas como cotas obrigatórias (*farīḍatan mina llāh*, "prescrição de Deus"). Para tornar a lei aplicável, a jurisprudência islâmica posterior (a partir do califa Omar) precisou criar o mecanismo extra-corânico do *ʿawl* (*عَوْل*, redução proporcional das frações), reconhecendo na prática a falha matemática do texto.
 
 ### Quantos grupos haverá no Dia do Juízo? (3 grupos ou 2 grupos?)
