@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+
+site:
+  title: Contradições do Alcorão
+  structure:
+    - type: space
+      key: contradicoes-alcorao
+      title: Contradições do Alcorão
+      path: contradicoes-alcorao
+      default: true
+      content:
+        directory: /
